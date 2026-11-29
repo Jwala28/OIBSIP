@@ -42,6 +42,21 @@ This repository contains my completed tasks and practical projects using Python,
 - Identifying patterns and trends
 - Extracting business insights
 
+### Level 2 Task 1: House Price Prediction using Linear Regression
+
+* Loaded and explored the housing dataset containing 545 records.
+* Analyzed numerical and categorical features.
+* Handled categorical variables using One-Hot Encoding.
+* Split the data into training and testing sets.
+* Built a Linear Regression model.
+* Evaluated the model using MAE, MSE, RMSE, and R-squared.
+* Visualized actual vs predicted prices and residuals.
+* Analyzed feature coefficients to understand their relationship with house prices.
+
+Notebook: `OIBSIP_Level2_Task1_House_Price_Prediction.ipynb`
+
+Dataset: `Housing.csv`
+
 ## Author
 Data Analytics Intern | B.Tech Computer Science and Engineering
 
